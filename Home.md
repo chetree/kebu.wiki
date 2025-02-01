@@ -1,26 +1,22 @@
 # Welcome to the kebu wiki!
 
 ## 1. Platform Installation
-The platform we are developing is based on a hard fork of the open-source ThingsBoard CE, with additional customizations to fit our needs. Please refer to the setup instructions in this [guide](https://thingsboard.io/docs/user-guide/install/ubuntu/) or in the section below
 
 ### Installing ThingsBoard CE on Ubuntu / Debian base Server
-*   Prerequisites
-*   Step 1. Install Java 17 (OpenJDK)
-*   Step 2. ThingsBoard service installation
-*   Step 3. Configure ThingsBoard database
-*   Step 4. Choose ThingsBoard queue service
-*   [Step 5. \[Optional\] Memory update for slow machines (4GB of RAM)](#step-5-optional-memory-update-for-slow-machines-4gb-of-ram)
-*   Step 6. Run installation script
-*   Step 7. Start ThingsBoard service
-*   Post-installation steps
-*   Troubleshooting
-*   Next steps
+The platform we are developing is based on a hard fork of the open-source ThingsBoard CE, with additional customizations to fit our needs. Please refer to the setup instructions in this [guide](https://thingsboard.io/docs/user-guide/install/ubuntu/) or in the section below
 
-### Prerequisites
-
-This guide describes how to install ThingsBoard on Ubuntu 20.04 LTS / 22.04 LTS / 24.04 LTS. Hardware requirements depend on chosen database and amount of devices connected to the system. To run ThingsBoard and PostgreSQL on a single machine you will need at least 4Gb of RAM. To run ThingsBoard and Cassandra on a single machine you will need at least 8Gb of RAM.
-
-### Step 1. Install Java 17 (OpenJDK)
+### Table of Contents
+* [Prerequisites](#prerequisites)
+* [Step 1. Install Java 17 (OpenJDK)](#step-1-install-java-17-openjdk)
+* [Step 2. ThingsBoard Service Installation](#step-2-thingsboard-service-installation)
+* [Step 3. Configure ThingsBoard Database](#step-3-configure-thingsboard-database)
+* [Step 4. Choose ThingsBoard Queue Service](#step-4-choose-thingsboard-queue-service)
+* [Step 5. [Optional] Memory Update for Slow Machines (4GB of RAM)](#step-5-optional-memory-update-for-slow-machines-4gb-of-ram)
+* [Step 6. Run Installation Script](#step-6-run-installation-script)
+* [Step 7. Start ThingsBoard Service](#step-7-start-thingsboard-service)
+* [Post-Installation Steps](#post-installation-steps)
+* [Troubleshooting](#troubleshooting)
+* [Next Steps](#next-steps)
 
 ThingsBoard service is running on Java 17. Follow this instructions to install OpenJDK 17:
 
@@ -50,10 +46,8 @@ OpenJDK 64-Bit Server VM (...)
 
 Download installation package.
 
-```
-[Download File](https://raw.githubusercontent.com/username/repo/branch/path/to/file.ext)
+[Download installer File](https://raw.githubusercontent.com/username/repo/branch/path/to/file.ext)
 
-```
 
 Install ThingsBoard as a service
 
