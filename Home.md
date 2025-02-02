@@ -61,14 +61,14 @@ OpenJDK 64-Bit Server VM (...)
 
 ---
 
-## Step 2. ThingsBoard Service Installation
+## Step 2. kebu_platform Service Installation
 1. Download the installation package:  
-   [Download Installer File](https://raw.githubusercontent.com/username/repo/branch/path/to/file.ext)
+   [Download Installer File](https://github.com/chetree/kebu/releases/download/Delivery_v3.9.1/kebu_platform.deb)
 
-2. Install ThingsBoard as a service:
+2. Install kebu_platform as a service:
 
 ```bash
-sudo dpkg -i thingsboard-3.9.deb
+sudo dpkg -i kebu_platform.deb
 ```
 
 ---
