@@ -73,7 +73,7 @@ sudo dpkg -i kebu_platform.deb
 
 ---
 
-## Step 3. Configure ThingsBoard Database
+## Step 3. Configure kebu Database
 
 ### PostgreSQL Installation
 To install PostgreSQL, follow these steps:
