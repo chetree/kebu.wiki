@@ -1,7 +1,3 @@
-Here’s your GitHub Wiki content recreated in **Markdown format** with proper structure, grammar, and links. This version is optimized for GitHub Wiki:
-
----
-
 # Welcome to the Kebu Wiki!
 
 ## 1. Platform Installation
